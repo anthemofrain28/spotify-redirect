@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Opening Spotify...</title>
+  <script>
+    window.onload = function () {
+      var spotifyApp = "spotify://track/7sDP0pkdhhw43x2JoMKDd9?si=2e508e71640d4809";
+      var spotifyWeb = "https://open.spotify.com/track/7sDP0pkdhhw43x2JoMKDd9?si=2e508e71640d4809";
+
+      setTimeout(function () {
+        window.location.href = spotifyApp;
+      }, 200);
+
+      setTimeout(function () {
+        window.location.href = spotifyWeb;
+      }, 1000);
+    };
+  </script>
+</head>
+<body style="font-family: Arial; text-align:center; margin-top:80px;">
+  <h2>Opening Spotify...</h2>
+</body>
+</html>
